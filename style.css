@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  transition: background-image 1s ease-in-out;
+  font-family: sans-serif;
+}
+
+.fond-soleil {
+  /* Image ciel ensoleillé */
+  background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600');
+}
+
+.fond-pluie {
+  /* Image pluie / gouttes d'eau */
+  background-image: url('https://images.unsplash.com/photo-1515694346937-94d85e41e6f0?w=1600');
+}
+
+.fond-orage {
+  /* Image orage */
+  background-image: url('https://images.unsplash.com/photo-1605727216801-e27ce1d0cc28?w=1600');
+}
+
+.fond-nuage {
+  /* Image ciel nuageux */
+  background-image: url('https://images.unsplash.com/photo-1499934529287-415305530e62?w=1600');
+}
+
+.meteo-wrapper {
+  max-width: 340px;
+  margin: 40px auto;
+}
+
+.meteo-wrapper label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: white;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+.meteo-wrapper select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 14px;
+}
+
+.meteo-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  color: #333;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.meteo-card h3 {
+  margin: 0 0 10px 0;
+  color: #222;
+}
+
+.meteo-icone {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto;
+}
+
+#meteo-temp {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 10px 0;
+}

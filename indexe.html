@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TND Météo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="meteo-wrapper">
+    <label for="select-ville">Choisir une ville :</label>
+    <select id="select-ville">
+      <option value="4.0511,9.7679,Douala">Douala</option>
+      <option value="3.8480,11.5021,Yaoundé">Yaoundé</option>
+      <option value="9.3014,13.3977,Garoua">Garoua</option>
+      <option value="5.9631,10.1591,Bamenda">Bamenda</option>
+    </select>
+
+    <div id="meteo-douala" class="meteo-card">
+      <h3 id="meteo-titre">Météo à Douala</h3>
+      <div id="meteo-icone" class="meteo-icone"></div>
+      <p id="meteo-temp">--°C</p>
+      <p id="meteo-desc">Chargement...</p>
+      <p id="meteo-vent"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
